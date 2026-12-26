@@ -20,4 +20,4 @@ Dette repository er projektets versions- og kildekodelager. Projektet er udvikle
 
 ## Vigtig status
 
-Repository er oprettet og dokumentationsgrundlaget er lagt ind. Selve HTML-kildefilerne skal stadig overføres fra den lokale projektpakke, før quizzen kan køres direkte fra dette repository.
+Repository er oprettet, og projektets dokumentation er lagt ind. Selve HTML-kildefilerne er endnu ikke overført. De skal tilføjes, før quizzen kan køres direkte fra dette repository.
